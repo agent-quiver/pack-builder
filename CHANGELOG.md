@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0 (2026-12-11)
+
+- Release tags need not be protected (Quiver 0.28.0 serves any `vX.Y.Z` and seals each version on first read):
+  - `release-pack` 1.1.0: §4 is now optional, only to limit who may release;
+  - `fork-pack` 1.0.2: no protection step before tagging a fork;
+  - `standards.quiver-pack` 1.2.1: adapted from the engineering pack's 1.2.0, which drops "protected".
+
 ## 0.4.2 (2026-11-18)
 
 - `standards.quiver-pack` 1.1.1: the same text as 1.1.0, now its own version with `provenance` (adapted from the

@@ -57,8 +57,8 @@ Show the person the diff and wait for their word (`improve-artifact` §6–8: a 
 fork). Offer to protect the default branch, so later changes also arrive by merge request; a private repository on a
 free plan may not offer protection — say so.
 
-**Protect release tags first** (`release-pack` §4). Rulesets and protected tags do not come with a fork, and Quiver
-refuses to serve an unprotected tag on a forge that offers protection. Then tag with `release-pack`.
+Then tag a release with `release-pack`. Tag rules do not come with a fork, and Quiver does not need them
+(`release-pack` §4).
 
 ## 5. Put the fork in the quiver
 

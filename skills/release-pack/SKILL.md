@@ -32,12 +32,11 @@ uvx --from git+https://github.com/agent-quiver/quiver-check@<commit> quiver-chec
 
 It confirms the tag equals the version and the changelog entry is dated. Fix every finding before tagging.
 
-## 4. Protect release tags (once per repository)
+## 4. Who may release (optional)
 
-- **GitHub:** a tag ruleset on `refs/tags/v*` with "Restrict updates" and "Restrict deletions" (Settings →
-  Rules → Rulesets). A private repository on GitHub Free has no rulesets; Quiver then serves its tags as they are
-  and keeps the first copy of each version.
-- **GitLab:** Settings → Repository → Protected tags, `v*`, allowed to create: Maintainers.
+Quiver serves any `vX.Y.Z` tag and seals each version on first read: moving a tag later never changes what it
+serves. Protecting tags is not needed. Do it only to limit who may release: a tag ruleset on `refs/tags/v*` on
+GitHub (Settings → Rules → Rulesets), or Settings → Repository → Protected tags, `v*`, on GitLab.
 
 ## 5. Tag and push
 

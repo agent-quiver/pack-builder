@@ -56,8 +56,9 @@ named in prose with its pack id. Version 1.x has no cross-pack reference syntax.
 
 ## 4. Versions and releases
 
-- A release is a protected tag `vX.Y.Z` on the default branch. Nothing else is a release. A tag is never moved
+- A release is a tag `vX.Y.Z` on the default branch. Nothing else is a release. A tag is never moved
   or deleted. Quiver records each tag by commit and sha256 and keeps serving what it recorded.
+- Protecting release tags on the forge is optional; it only limits who may release.
 - The pack version follows semver over the pack as a whole:
   - **major:** an artifact removed or renamed, or a breaking contract change;
   - **minor:** an artifact added or changed compatibly;

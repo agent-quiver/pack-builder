@@ -1,9 +1,9 @@
 id: release-pack
 kind: skill
-version: 1.0.0
+version: 1.1.0
 title: Release a pack
-description: 'Release a Quiver pack: choose the semver bump, update the manifest, changelog and README, check with the tag, protect release tags, tag and verify.'
-card: 'A pack is ready for a new version: bump, changelog, check with the tag, then the protected release tag Quiver serves.'
+description: 'Release a Quiver pack: choose the semver bump, update the manifest, changelog and README, check with the tag, tag and verify.'
+card: 'A pack is ready for a new version: bump, changelog, check with the tag, then the release tag Quiver serves.'
 discovery:
   queries:
   - release a new version of my pack
